@@ -18,7 +18,16 @@ The height is about 3000 units tall, and props start spawning at about 160 units
 Cratewars is a very fun gamemode to map for. This consists of maps similar to that of most other gamemodes; but the key part is a whole bunch of crates scattered around the map. You should place a whole bunch of breakable *prop_physics* crates to begin with; and also consider using the *crate_spawner* entity to spawn new crates as the gamemode continues.
 
 # Capture The Flag
-This section will be written after CTF is reworked.
+There's a lot of entities that are needed for Capture The Flag.
+* _func_blue_capture_ marks the area where BLUE team needs to return the ball
+* _func_red_capture_ marks the area where RED team needs to return the ball
+* _ctf_blue_marker_ is a point entity that should be placed in the middle of the BLUE capture zone
+* _ctf_red_marker_ is a point entity that should be placed in the middle of the RED capture zone
+* _ctf_flagspawn_ should be used to mark where the ball should spawn
+
+Place team spawns considering the constraints of the gamemode. In general, it is probably a good idea to place BLUE spawns near the RED capture zone, and vice versa; as this leads to a more balanced game. Experimenting with different spawn locations & goal types is highly recommended to create a unique CTF map.
+
+The ball can be comfortably tossed about 448-512 units forward; about 320 units in the air; and can comfortably be 'arced' into goals around 128-192 units above the ground. Experiment to find unique ways to place the goals in your map!
 
 # Dodgeball
 Dodgeball maps should be very symmetrical maps. In the centre of the map, add at least 5 _db_ballspawn_ entities to mark locations where the dodgeballs should be spawned.
