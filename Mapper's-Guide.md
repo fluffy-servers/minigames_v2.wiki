@@ -26,11 +26,11 @@ If possible, try and design maps to be as general as possible to encompass multi
 Simply designing a fun deathmatch level with balanced gameplay will often play well. Remember that visibility is important, so avoid creating maps with dark rooms where players are hard to see. Originality is an important factor as well but don’t sacrifice the core gameplay experience in doing so. 
 
 # Gamemodes
-### Bomb Tag
+### Bomb Tag: fast paced gamemode where one player is given a ticking time bomb and must pass it off to another player before it explodes.
 
-### Climb
+### Climb: 
 
-### Crate Wars
+### Crate Wars:
 
 ### Capture the Flag
 
