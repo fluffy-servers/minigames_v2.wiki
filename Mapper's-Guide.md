@@ -20,7 +20,7 @@ You can add spawnpoints for **FFA** gamemodes, **team** gamemodes, or both.
 Any gamemode-specific spawns will be mentioned in the corresponding sections.
 
 ### General PVP Gamemodes
-A fair few of the gamemodes are currently simple PVP deathmatch gamemodes (Gun Game, Sniper Wars, etc.)
+A fair few of the gamemodes are currently simple PVP deathmatch gamemodes (Gun Game, Kingmaker, etc.)
 If possible, try and design maps to be as general as possible to encompass multiple of these gametypes.
 
 Simply designing a fun deathmatch level with balanced gameplay will often play well. Remember that visibility is important, so avoid creating maps with dark rooms where players are hard to see. Originality is an important factor as well but don’t sacrifice the core gameplay experience in doing so. 
@@ -68,3 +68,6 @@ Be the last one standing by shooting at the slowing-decaying platform below to k
 
 ### Suicide Barrels
 Similar to infection but all the zombies are sentient barrels with a tendency to explode. 
+
+### Sniper Wars
+Battle in a large scale environment with a distinct kit of weaponry and equipment.  
