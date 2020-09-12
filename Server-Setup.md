@@ -1,6 +1,8 @@
 # Downloading from Github
 It's recommended to get the current gamemodes from the master branch. From the main Github page, click the green code button, and then download as zip. You can also just click [here](https://github.com/fluffy-servers/minigames_v2/archive/master.zip).
 
+![Example of downloading the gamemodes from the Github](https://i.imgur.com/yhBdMjj.png)
+
 For a different branch (for upcoming content), select the branch from the dropdown on the top left, and then download as above.
 
 Occasionally, we release a stable build of Minigames. You can find and download these from the releases page [here](https://github.com/fluffy-servers/minigames_v2/releases).
