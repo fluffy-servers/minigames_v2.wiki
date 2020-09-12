@@ -51,14 +51,18 @@ Party gamemode where players must reach the finish line without getting crushed 
 Survive against player-controlled zombies that are dead set on infecting and converting all remaining humans.
 
 ### Junk Joust
+Eliminate your enemies by throwing physics props at them with gravity guns in an intense free-for-all style mode.
 
 ### Laser Dance
 
 ### Lava
+Find protection from the ever-strengthening pool of lava through any means necessary.
 
 ### Microgames
+Series of fast-paced microgames with multiple rounds and unique challenges.
 
 ### Pitfall
+Be the last one standing by shooting at the slowing-decaying platform below to knock your enemies into the void.
 
 ### Poltergeist
 
