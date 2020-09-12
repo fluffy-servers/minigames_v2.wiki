@@ -1,5 +1,5 @@
 # Introduction
-Minigames is a collection of exciting gamemodes, developed by Fluffy Servers. We have a bunch of new content, and a few remakes of gamemodes from the glory days of Fretta.
+Minigames is a collection of exciting gamemodes developed by Fluffy Servers. We have a bunch of new content and a few remakes of gamemodes from the glory days of Fretta.
 
 If you've found this page, you're probably interested in mapping for Minigames. Here's some basic outlines for each gamemode. Don't be scared to message me any questions you may have! We're still working on getting some proper promotional material to show off gamemodes.
 
@@ -20,10 +20,10 @@ You can add spawnpoints for **FFA** gamemodes, **team** gamemodes, or both.
 Any gamemode-specific spawns will be mentioned in the corresponding sections.
 
 ### General PVP Gamemodes
-A fair few of the gamemodes are currently simple PVP deathmatch gamemodes (Gun Game, Kingmaker, etc.)
+A fair few of the gamemodes are currently simple PVP deathmatch gamemodes (Gun Game, Sniper Wars, etc.)
 If possible, try and design maps to be as general as possible to encompass multiple of these gametypes.
 
-There's not a ton of map advice I can give for these - anything that works well as an arena shooter or generic deathmatch map will probably suffice.
+Try and design a fun deathmatch level with balanced gameplay and chances are it’ll play well. Remember that visibility is important, don’t create a map with dark rooms where players are hard to see. Originality is an important factor as well but don’t sacrifice the core gameplay experience in doing so. 
 
 # Gamemodes
 ### Bomb Tag
