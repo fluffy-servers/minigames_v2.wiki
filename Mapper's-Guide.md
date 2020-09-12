@@ -27,25 +27,25 @@ Simply designing a fun deathmatch level with balanced gameplay will often play w
 
 # Gamemodes
 ### Bomb Tag 
-Fast paced gamemode where one player is given a ticking time bomb and must pass it off to another player before it explodes.
+One player is given a ticking time bomb and must pass it off to another player before it explodes.
 
 ### Climb 
-Chaotic gamemode where multiple players must scale randomly-generated props before time runs out. 
+Players must scale randomly-generated props to reach the surface before anyone else.
 
 ### Crate Wars 
-Arcade gamemode where two teams battle to destroy each other's crates with crowbars and pistols.
+Two teams battle to destroy each other's crates with crowbars and pistols.
 
 ### Capture the Flag 
-Team-based gamemode where two teams must capture the other team's flag without having their own stolen.
+Use teamwork to capture the other team's flag without having their own stolen.
 
 ### Dodgeball
-Traditional dodgeball gamemode but everyone has gravity guns that vaporize enemy players.
+It's just like dodgeball but everyone has gravity guns that vaporize enemy players.
 
 ### Duck Hunt
-Intense gamemode where players must parkour to the finish without being killed by an elite team of snipers. 
+One team must parkour to the finish while the other attempts to pick them off with sniper rifles.
 
 ### Incoming
-Party gamemode where players must reach the finish line without getting crushed by incoming props. 
+Reach the finish line without getting crushed by incoming props. 
 
 ### Infection
 Survive against player-controlled zombies that are dead set on infecting and converting all remaining humans.
