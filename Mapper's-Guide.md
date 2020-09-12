@@ -39,12 +39,14 @@ Arcade gamemode where two teams battle to destroy each other's crates with crowb
 Team-based gamemode where two teams must capture the other team's flag without having their own stolen.
 
 ### Dodgeball
+Traditional dodgeball gamemode but everyone has pulse rifles that vaporize enemy players.
 
 ### Duck Hunt
 
 ### Incoming
 
 ### Infection
+Survive against player-controlled zombies that are dead set on infecting and converting all remaining humans.
 
 ### Junk Joust
 
@@ -59,3 +61,4 @@ Team-based gamemode where two teams must capture the other team's flag without h
 ### Poltergeist
 
 ### Suicide Barrels
+Similar to infection but all the zombies are sentient barrels with a tendency to explode. 
