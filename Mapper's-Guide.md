@@ -28,13 +28,13 @@ Simply designing a fun deathmatch level with balanced gameplay will often play w
 # Gamemodes
 ### Bomb Tag: fast paced gamemode where one player is given a ticking time bomb and must pass it off to another player before it explodes.
 
-### Climb: 
+### Climb: chaotic gamemode where multiple players must scale randomly-generated props before time runs out. 
 
-### Crate Wars:
+### Crate Wars: arcade gamemode where two teams battle to destroy each other's crates with crowbars and pistols.
 
-### Capture the Flag
+### Capture the Flag: team-based gamemode where two teams must capture the other team's flag without having their own stolen.
 
-### Dodgeball
+### Dodgeball: 
 
 ### Duck Hunt
 
