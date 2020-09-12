@@ -26,13 +26,17 @@ If possible, try and design maps to be as general as possible to encompass multi
 Simply designing a fun deathmatch level with balanced gameplay will often play well. Remember that visibility is important, so avoid creating maps with dark rooms where players are hard to see. Originality is an important factor as well but don’t sacrifice the core gameplay experience in doing so. 
 
 # Gamemodes
-### Bomb Tag: fast paced gamemode where one player is given a ticking time bomb and must pass it off to another player before it explodes.
+### Bomb Tag: 
+fast paced gamemode where one player is given a ticking time bomb and must pass it off to another player before it explodes.
 
-### Climb: chaotic gamemode where multiple players must scale randomly-generated props before time runs out. 
+### Climb: 
+chaotic gamemode where multiple players must scale randomly-generated props before time runs out. 
 
-### Crate Wars: arcade gamemode where two teams battle to destroy each other's crates with crowbars and pistols.
+### Crate Wars: 
+arcade gamemode where two teams battle to destroy each other's crates with crowbars and pistols.
 
-### Capture the Flag: team-based gamemode where two teams must capture the other team's flag without having their own stolen.
+### Capture the Flag: 
+team-based gamemode where two teams must capture the other team's flag without having their own stolen.
 
 ### Dodgeball: 
 
