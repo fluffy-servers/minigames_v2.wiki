@@ -15,3 +15,20 @@ If you're trying to test a game with bots, please note that these gamemodes will
 `gamemode fluffy_suicidebarrels`
 
 You can then start a game as normal. If you don't have human players to test with, type `bot` to add a dumb bot to the game.
+
+# Database Setup
+If you're not setting up a proper server, you can safely skip this step. To disable the database completely, type `mg_db_enabled 0` in the server console.
+
+For storing data, Minigames uses [MySQLOO](https://github.com/FredyH/MySQLOO) to connect to a MySQL database. Please ensure that you have MySQLOO installed if you want to use a database.
+
+To configure the database connection, create a `db_config.lua` inside `fluffy_mg_base/gamemodes`. This file should look like the following:
+
+```
+GM.DB_IP = (ip address)
+GM.DB_USERNAME = (username)
+GM.DB_PASSWORD = (password)
+GM.DB_DATABASE = (database)
+```
+
+To create the database tables, type `lua_run GAMEMODE:CreateDBTables()` in your server console. (concommand coming soon!)
+
