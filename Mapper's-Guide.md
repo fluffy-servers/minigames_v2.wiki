@@ -23,7 +23,7 @@ Any gamemode-specific spawns will be mentioned in the corresponding sections.
 A fair few of the gamemodes are currently simple PVP deathmatch gamemodes (Gun Game, Sniper Wars, etc.)
 If possible, try and design maps to be as general as possible to encompass multiple of these gametypes.
 
-Try and design a fun deathmatch level with balanced gameplay and chances are it’ll play well. Remember that visibility is important, don’t create a map with dark rooms where players are hard to see. Originality is an important factor as well but don’t sacrifice the core gameplay experience in doing so. 
+Simply designing a fun deathmatch level with balanced gameplay will often play well. Remember that visibility is important, don’t create a map with dark rooms where players are hard to see. Originality is an important factor too but don’t sacrifice the core gameplay experience in doing so. 
 
 # Gamemodes
 ### Bomb Tag
