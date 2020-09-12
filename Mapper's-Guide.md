@@ -65,6 +65,7 @@ Series of fast-paced microgames with multiple rounds and unique challenges.
 Be the last one standing by shooting at the slowing-decaying platform below to knock your enemies into the void.
 
 ### Poltergeist
+Survivors must stay alive while fighting against player-controlled props that can kill humans with enough velocity. 
 
 ### Suicide Barrels
 Similar to infection but all the zombies are sentient barrels with a tendency to explode. 
