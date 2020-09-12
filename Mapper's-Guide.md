@@ -39,11 +39,13 @@ Arcade gamemode where two teams battle to destroy each other's crates with crowb
 Team-based gamemode where two teams must capture the other team's flag without having their own stolen.
 
 ### Dodgeball
-Traditional dodgeball gamemode but everyone has pulse rifles that vaporize enemy players.
+Traditional dodgeball gamemode but everyone has gravity guns that vaporize enemy players.
 
 ### Duck Hunt
+Intense gamemode where players must parkour to the finish without being killed by an elite team of snipers. 
 
 ### Incoming
+Party gamemode where players must reach the finish line without getting crushed by incoming props. 
 
 ### Infection
 Survive against player-controlled zombies that are dead set on infecting and converting all remaining humans.
