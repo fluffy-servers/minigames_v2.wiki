@@ -8,8 +8,8 @@ If you've found this page, you're probably interested in mapping for Minigames. 
 # General Guidelines
 - Don't be afraid to experiment!
 - We host Minigames sessions every Friday night (Australian time); feel free to come along to get a feel for the various gamemodes
-- For some example map VMFs, click here: [link pending]
-- For a guide on setting up Minigames locally, click here: [link pending]
+- For some example map VMFs, click [here](no link).
+- For a guide on setting up Minigames locally, click [here](https://github.com/fluffy-servers/minigames_v2/wiki/Server-Setup).
 
 ### Spawnpoints
 You can add spawnpoints for **FFA** gamemodes, **Team** gamemodes, or both.
@@ -24,3 +24,32 @@ If possible, try and design maps to be as general as possible to encompass multi
 There's not a ton of map advice I can give for these - anything that works well as an arena shooter or generic deathmatch map will probably suffice.
 
 # Gamemodes
+### Bomb Tag
+
+### Climb
+
+### Crate Wars
+
+### Capture the Flag
+
+### Dodgeball
+
+### Duck Hunt
+
+### Incoming
+
+### Infection
+
+### Junk Joust
+
+### Laser Dance
+
+### Lava
+
+### Microgames
+
+### Pitfall
+
+### Poltergeist
+
+### Suicide Barrels
