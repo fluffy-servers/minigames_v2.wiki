@@ -12,9 +12,10 @@ If you've found this page, you're probably interested in mapping for Minigames. 
 - For a guide on setting up Minigames locally, click [here](https://github.com/fluffy-servers/minigames_v2/wiki/Server-Setup).
 
 ### Spawnpoints
-You can add spawnpoints for **FFA** gamemodes, **Team** gamemodes, or both.
-* FFA: Add around 32 _info_player_start_ spawnpoints scattered around the map
-* Teams: Add around 16 _info_player_terrorist_ for **BLUE** team spawns, and around 16 _info_player_counterterrorist_ for **RED** team spawns.
+You can add spawnpoints for **FFA** gamemodes, **team** gamemodes, or both.
+* **FFA:** Add around 32 _info_player_start_ spawnpoints scattered around the map
+* **Team BLUE:** Add around 16 _info_player_terrorist_ for **BLUE** team spawns.
+* **Team RED:** Add around 16 _info_player_counterterrorist_ for **RED** team spawns.
 Any gamemode-specific spawns will be mentioned in the corresponding sections.
 
 ### General PVP Gamemodes
