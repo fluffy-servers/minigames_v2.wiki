@@ -8,7 +8,7 @@ If you've found this page, you're probably interested in mapping for Minigames. 
 # General Guidelines
 - Don't be afraid to experiment!
 - We host Minigames sessions every Friday night (Australian time); feel free to come along to get a feel for the various gamemodes
-- For some example map VMFs, click [here](no link).
+- For some example map VMFs, click [here](https://github.com/fluffy-servers/minigames_v2/tree/master/minigames_vmfs).
 - For a guide on setting up Minigames locally, click [here](https://github.com/fluffy-servers/minigames_v2/wiki/Server-Setup).
 
 ### Spawnpoints
