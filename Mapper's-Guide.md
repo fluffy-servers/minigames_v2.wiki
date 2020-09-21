@@ -25,6 +25,17 @@ If possible, try and design maps to be as general as possible to encompass multi
 
 Simply designing a fun deathmatch level with balanced gameplay will often play well. Remember that visibility is important, so avoid creating maps with dark rooms where players are hard to see. Originality is an important factor as well but don’t sacrifice the core gameplay experience in doing so. 
 
+### Weaponry
+#### Spawners
+There are two different types of spawner entities: `mg_health_spawner` and `mg_weapon_spawner`.
+
+Health spawners can spawn either **small** or **large** health packs.
+
+Weapon spawners can be assigned a level between 1 and 3. The weapons spawned at each level are chosen by the gamemode.
+
+#### Equipment
+You can use [game_player_equip](https://developer.valvesoftware.com/wiki/Game_player_equip) to add weapons to player loadouts. This will **not** remove the default gamemode weapons.
+
 # Gamemodes
 ### Bomb Tag 
 One player is given a ticking time bomb and must pass it off to another player before it explodes.
