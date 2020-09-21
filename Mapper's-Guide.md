@@ -29,46 +29,111 @@ Simply designing a fun deathmatch level with balanced gameplay will often play w
 ### Bomb Tag 
 One player is given a ticking time bomb and must pass it off to another player before it explodes.
 
+#
 ### Climb 
 Players must scale randomly-generated props to reach the surface before anyone else.
 
+#### Dimensions
+The default bounds for platform generation:
+```
+local mins = Vector(-736, -736, 160)
+local maxs = Vector(736, 736, 3000)
+```
+An entity to configure these dimensions is WIP - please let me know if you want this prioritised.
+
+#
 ### Crate Wars 
 Two teams battle to destroy each other's crates with crowbars and pistols.
+This gamemode can be either *symmetric* or *asymmetric*. This will automatically be determined by what crates are placed in the map.
 
+#### Crates
+Place `crate_blue` and `crate_red` entities for crates in each team's base. For crate spawners, use `crate_spawner_blue` and `crate_spawner_red`
+
+#
 ### Capture the Flag 
 Use teamwork to capture the other team's flag without having their own stolen.
 
-### Dodgeball
-It's just like dodgeball but everyone has gravity guns that vaporize enemy players.
+This gamemode is WIP - check back soon.
 
+#
+### Dodgeball
+The classic high-school sport, except with high-velocity gravity guns.
+
+The centre of the map should be separated by a dividing player clip brush, so that players cannot cross to the enemy team. In this dividing line, multiple `db_ballspawn` entities should be placed.
+
+#
 ### Duck Hunt
 One team must parkour to the finish while the other attempts to pick them off with sniper rifles.
 
-### Incoming
-Reach the finish line without getting crushed by incoming props. 
+This gamemode is being phased out.
 
+#
+### Incoming
+Reach the finish line without getting crushed by incoming props.
+
+### Props
+You can use either `inc_prop_spawner` or `slope_prop_spawner` as a point for spawning props. Models are not customisable.
+
+You can use either `inc_prop_remover` or `slope_prop_remover` as a trigger for removing props. Please ensure that props get cleaned up properly!
+
+### Victory
+You can use either `inc_winners_area` or `slope_winners_area` as a trigger for the end of the course.
+
+#
 ### Infection
 Survive against player-controlled zombies that are dead set on infecting and converting all remaining humans.
 
+#### Spawns
+Infection will use the default spawns where applicable. **However**, if you're designing a map for multiple gamemode it is strongly recommended to add Infection unique spawns. Use `info_player_infected` and `info_player_survivor`.
+
+#
 ### Junk Joust
 Eliminate your enemies by throwing physics props at them with gravity guns in an intense free-for-all style mode.
 
-### Laser Dance
+#### Props
+Props are placed by scattering `prop_physics` entities around the map. You can use any model you want.
 
+#
 ### Lava
 Find protection from the ever-strengthening pool of lava through any means necessary.
 
+This gamemode is WIP - check back soon.
+
+#
 ### Microgames
 Series of fast-paced microgames with multiple rounds and unique challenges.
 
+Documentation pending - see the VMF in this repository as a starting point.
+
+#
 ### Pitfall
 Be the last one standing by shooting at the slowing-decaying platform below to knock your enemies into the void.
 
+#### Dimensions
+Map dimensions are to be confirmed.
+
+#### Platform Styling
+You can adjust the colour of the platforms using the `pf_settings` entity.
+
+Platform models are planned to be customisable in the near future.
+
+#
 ### Poltergeist
-Survivors must stay alive while fighting against player-controlled props that can kill humans with enough velocity. 
+Survivors must stay alive while fighting against possessed props which can crash into players at high velocity.
 
+Assorted props will spawn at `prop_spawner` entities. It is **your responsibility** to ensure that these props get scattered around the map. I recommend trigger_push along with some moving parts.
+
+Prop models are currently hard-coded. This will be opened up to an entity later.
+
+#
 ### Suicide Barrels
-Similar to infection but all the zombies are sentient barrels with a tendency to explode. 
+A classic gamemode where barrels must sneakily self-destruct and eliminate the humans.
 
+The 'decoy' props scattered around the map are simply `prop_static` (or prop_dynamic) entities.
+
+#### Custom Models
+The default barrel model is `models/props_c17/oildrum001_explosive.mdl`. You can assign custom model(s) using the `sb_model_control` entity.
+
+#
 ### Sniper Wars
-Battle in a large scale environment with a distinct kit of weaponry and equipment.  
+Battle in a large scale environment with a distinct kit of weaponry and equipment. 
