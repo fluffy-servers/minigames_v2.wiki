@@ -1,1 +1,2 @@
 # Mapping
+The best reference point for most gamemodes is the [Mapper's Guide](https://github.com/fluffy-servers/minigames_v2/wiki/Mapper's-Guide) - this will cover most entities that you need to get started with any gamemode.
