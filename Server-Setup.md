@@ -8,13 +8,25 @@ For a different branch (for upcoming content), select the branch from the dropdo
 Occasionally, we release a stable build of Minigames. You can find and download these from the releases page [here](https://github.com/fluffy-servers/minigames_v2/releases).
 
 # Installing
-Copy all of the gamemode folders into **steamapps/common/GarrysMod/garrysmod/gamemodes**
+Copy the minigames_v2 folder into **steamapps/common/GarrysMod/garrysmod/addons**. 
 
-If you're trying to test a game with bots, please note that these gamemodes will not show up in the menu. To select a gamemode, use the console command `gamemode`, eg:
+Your folder structure should be something like **garrysmod/addons/minigames_v2/gamemodes/...**
+
+For releases before 1.3.10, you may need to copy the files into gamemodes directly, or setup the addon structure yourself.
+
+# Starting a Server
+Please note that these gamemodes won't show up in the menu (there's a lot of them - we're saving your sanity). To select a gamemode, you'll need to use the console command `gamemode`, eg:
 
 `gamemode fluffy_suicidebarrels`
 
 You can then start a game as normal. If you don't have human players to test with, type `bot` to add a dumb bot to the game.
+
+## Proxy Gamemode
+If you're running a proper server, you might like to keep your server in the Minigames category in the server browser. To do this, Minigames comes with a "proxy" gamemode. To use the proxy, use `gamemode minigames` when selecting a gamemode.
+
+Once you're using the proxy, you'll need to set `mg_proxy_gamemode fluffy_suicidebarrels` to pick the specific gamemode you want to use.
+
+If you're using the proxy gamemode, the default map rotation will automatically keep using the proxy gamemode. If you're not running a proper server, it's more than fine to not use the proxy gamemode.
 
 # Database Setup
 If you're not setting up a proper server, you can safely skip this step. To disable the database completely, type `mg_db_enabled 0` in the server console.
